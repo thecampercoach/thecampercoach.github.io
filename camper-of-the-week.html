@@ -49,7 +49,7 @@ document.getElementById("app").innerHTML=`
 <section class="contact" id="contact"><h2>Want a walkthrough, or just more info?</h2>
 <p class="lede">Tell me where to reach you and I'll get back to you myself. We can set up a time to walk through it together, talk trade or financing, or I can just answer questions first. No pressure either way.</p>
 ${c.formEndpoint?`
-<form action="${c.formEndpoint}" method="POST">
+<form id="lead-form" action="${c.formEndpoint}" method="POST">
 <input type="hidden" name="camper" value="${c.title} — Stock #${c.stock} — ${money(c.salePrice)} — week of ${c.weekOf}"/>
 <input type="hidden" name="_subject" value="Camper of the Week lead: ${c.title} #${c.stock}"/>
 <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
@@ -59,10 +59,17 @@ ${c.formEndpoint?`
 <div><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"/></div>
 <div class="full"><label for="interest">What would you like?</label><select id="interest" name="interest"><option>A walkthrough at the dealership</option><option>More info first</option><option>Talk trade-in or financing</option></select></div>
 <button class="btn full" type="submit">Ask Breandan about this camper</button>
+<p class="note full" id="form-status" role="status" aria-live="polite"></p>
 <p class="note full">I'll only use this to get back to you about this camper. I won't sell your info or add you to a mailing list unless you ask me to. Phone's optional — leave it if a call is easier than email.</p>
 </form>`:`
 <p style="margin-top:1.2rem"><a class="btn" href="tel:+16056893333">Call Breandan at 605-689-3333</a></p>
 <p class="note">Ask for Breandan and mention stock #${c.stock}. The contact form goes live once the form service is connected.</p>`}
 <p class="note">Prefer Facebook? <a style="color:#ffd9ae;font-weight:800" href="${c.marketplaceUrl}">See the full Marketplace listing with every photo</a>.</p>
 </section>`;
+const leadForm=document.getElementById("lead-form");
+if(leadForm){leadForm.addEventListener("submit",async e=>{e.preventDefault();const btn=leadForm.querySelector("button[type=submit]"),status=document.getElementById("form-status");btn.disabled=true;btn.textContent="Sending…";status.textContent="";
+try{const r=await fetch(leadForm.action,{method:"POST",body:new FormData(leadForm),headers:{Accept:"application/json"}});
+if(!r.ok)throw new Error("submit failed");
+leadForm.innerHTML='<p class="full" style="font-size:1.15rem;font-weight:800">Got it — thanks!</p><p class="note full">Your note about this camper is on its way to Breandan. He\'ll get back to you himself. Need him sooner? Call 605-689-3333 and ask for Breandan.</p>';
+}catch(err){btn.disabled=false;btn.textContent="Ask Breandan about this camper";status.textContent="That didn't go through — please try once more, or call Breandan at 605-689-3333.";}});}
 </script></body></html>
