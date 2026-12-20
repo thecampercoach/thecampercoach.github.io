@@ -31,7 +31,7 @@ footer{padding:2rem 0;color:var(--muted);font-size:.95rem}footer p{margin-top:.3
 </style></head><body>
 <div class="topnav"><div class="wrap"><a class="wordmark" href="/">The Camper Coach</a><nav aria-label="Site sections"><a href="/camper-of-the-week.html">Camper of the Week</a><a href="/#newsletter">Newsletter</a><a href="/#store">Store</a><a href="/#tips">Tips</a><a href="/#podcast">Podcast</a><a href="/#about">About</a></nav></div></div>
 <main><div class="wrap" id="app"></div></main>
-<footer><div class="wrap"><p><strong>Gavins Point Recreational Center</strong> · 3311 Debra Blvd, Yankton, SD 57078</p><p><a href="tel:+16056893333">605-689-3333</a> — ask for Breandan. Calls only, please. breandan @ gavinspointrec.com</p><p>The Camper Coach. Coaching you through camping season. Prices include the $299 doc fee. No hidden fees ever. Availability changes fast, so reach out to confirm this unit is still on the lot.</p></div></footer>
+<footer><div class="wrap"><p><strong>Gavins Point Recreational Center</strong> · 3311 Debra Blvd, Yankton, SD 57078</p><p><a href="tel:+16056893333" data-goatcounter-click="cotw-call-click" data-goatcounter-title="Camper of the Week call Breandan">605-689-3333</a> — ask for Breandan. Calls only, please. breandan @ gavinspointrec.com</p><p>The Camper Coach. Coaching you through camping season. Prices include the $299 doc fee. No hidden fees ever. Availability changes fast, so reach out to confirm this unit is still on the lot.</p></div></footer>
 <script src="camper-of-the-week.js"></script>
 <script>
 const c=window.CAMPER_OF_THE_WEEK, money=n=>"$"+n.toLocaleString("en-US");
@@ -62,14 +62,22 @@ ${c.formEndpoint?`
 <p class="note full" id="form-status" role="status" aria-live="polite"></p>
 <p class="note full">I'll only use this to get back to you about this camper. I won't sell your info or add you to a mailing list unless you ask me to. Phone's optional — leave it if a call is easier than email.</p>
 </form>`:`
-<p style="margin-top:1.2rem"><a class="btn" href="tel:+16056893333">Call Breandan at 605-689-3333</a></p>
+<p style="margin-top:1.2rem"><a class="btn" href="tel:+16056893333" data-goatcounter-click="cotw-call-click" data-goatcounter-title="Camper of the Week call Breandan">Call Breandan at 605-689-3333</a></p>
 <p class="note">Ask for Breandan and mention stock #${c.stock}. The contact form goes live once the form service is connected.</p>`}
-<p class="note">Prefer Facebook? <a style="color:#ffd9ae;font-weight:800" href="${c.marketplaceUrl}">See the full Marketplace listing with every photo</a>.</p>
+<p class="note">Prefer Facebook? <a style="color:#ffd9ae;font-weight:800" href="${c.marketplaceUrl}" data-goatcounter-click="cotw-marketplace-click" data-goatcounter-title="Camper of the Week Marketplace listing">See the full Marketplace listing with every photo</a>.</p>
 </section>`;
+
+// GoatCounter manual events (script loads async, so wait briefly for it).
+function gcEvent(name,title){let n=0;const t=setInterval(()=>{if(window.goatcounter&&window.goatcounter.count){clearInterval(t);window.goatcounter.count({path:name,title:title,event:true});}else if(++n>50){clearInterval(t);}},100);}
+const contactSection=document.getElementById("contact");
+if(contactSection&&"IntersectionObserver" in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();gcEvent("cotw-form-view","Camper of the Week form viewed");}},{threshold:.25});io.observe(contactSection);}
 const leadForm=document.getElementById("lead-form");
 if(leadForm){leadForm.addEventListener("submit",async e=>{e.preventDefault();const btn=leadForm.querySelector("button[type=submit]"),status=document.getElementById("form-status");btn.disabled=true;btn.textContent="Sending…";status.textContent="";
 try{const r=await fetch(leadForm.action,{method:"POST",body:new FormData(leadForm),headers:{Accept:"application/json"}});
 if(!r.ok)throw new Error("submit failed");
+gcEvent("cotw-lead-submit","Camper of the Week lead submitted");
 leadForm.innerHTML='<p class="full" style="font-size:1.15rem;font-weight:800">Got it — thanks!</p><p class="note full">Your note about this camper is on its way to Breandan. He\'ll get back to you himself. Need him sooner? Call 605-689-3333 and ask for Breandan.</p>';
 }catch(err){btn.disabled=false;btn.textContent="Ask Breandan about this camper";status.textContent="That didn't go through — please try once more, or call Breandan at 605-689-3333.";}});}
-</script></body></html>
+</script>
+<script data-goatcounter="https://thecampercoach.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
