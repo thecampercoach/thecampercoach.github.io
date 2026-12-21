@@ -43,6 +43,7 @@ document.getElementById("app").innerHTML=`
 <div class="price"><div><div class="sale">${money(c.salePrice)}</div><div>Sale price, doc fee included</div></div>
 <div><span class="list">${money(c.listPrice)} list</span><br/><span class="save">You save ${money(save)} — that's ${pct}% off</span></div></div>
 <p style="max-width:46rem">${c.intro}</p>
+${c.videoUrl?`<h2 style="margin-top:2rem">Watch the walkthrough</h2><div style="position:relative;padding-top:56.25%;margin-top:1rem;border-radius:1.1rem;overflow:hidden;box-shadow:var(--shadow)"><iframe src="${c.videoUrl}" title="${c.videoTitle||c.title}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>`:""}
 <h2 style="margin-top:2rem">The cool stuff</h2>
 <div class="grid">${c.highlights.map(h=>`<div class="card"><h3>${h[0]}</h3><p>${h[1]}</p></div>`).join("")}</div>
 <div class="grid gallery">${c.gallery.map(g=>`<img src="${g[0]}" alt="${g[1]}" loading="lazy"/>`).join("")}</div>

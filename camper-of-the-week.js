@@ -34,5 +34,7 @@ window.CAMPER_OF_THE_WEEK = {
     ["images/bedroom.jpg", "Front private queen bedroom"]
   ],
   notice: "One heads-up on timing: Gavins Point is closed Thursday December 24 through Sunday December 27 for Christmas, and we reopen Monday December 28. Send this over any time, and we'll set your walkthrough for a day the gate's actually open.",
+  videoUrl: "https://www.youtube.com/embed/8wYfYAe3U7c",
+  videoTitle: "2027 Keystone Cougar 360MBI Walkthrough",
   marketplaceUrl: "https://www.facebook.com/marketplace/item/1731210698520940"
 };
