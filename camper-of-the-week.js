@@ -11,24 +11,28 @@ window.CAMPER_OF_THE_WEEK = {
   formEndpoint: "https://formspree.io/f/xnpvbjqr",
   weekOf: "December 21, 2026",
   condition: "New",
-  title: "2026 Keystone Arcadia Super Lite 294SLRD",
+  title: "2027 Keystone Cougar 360MBI",
   kind: "Fifth wheel",
-  stock: "2072",
-  listPrice: 79999,
-  salePrice: 54149,
+  stock: "2486",
+  listPrice: 104329,
+  salePrice: 75249,
   hero: "images/hero.jpg",
-  heroAlt: "2026 Keystone Arcadia Super Lite 294SLRD fifth wheel from the entry side, door and steps showing",
-  intro: "Three slides and a rear living room that actually feels like a living room. The opposing slides open up theater seating across from the entertainment center and fireplace, the kitchen sits in the middle where it belongs, and there's an outdoor kitchen for the nights nobody wants to cook inside. At 33 ft 2 in and 9,065 lbs dry, it's a real fifth wheel that doesn't demand a dually to enjoy it.",
+  heroAlt: "2027 Keystone Cougar 360MBI fifth wheel from the entry side, door and steps showing",
+  intro: "Most fifth wheels make everybody share one living space and hope for the best. This one gives you a room in the middle with a door you can actually close, and a loft above it the kids will claim before you've finished the walkthrough. Four slides open the back end around theater seating and a kitchen island, and you still get your own private bedroom up front. It sleeps 7, runs 39 ft 3 in, and it's the floorplan I'd point a family with guests, grandkids, or a work-from-the-campground job toward first.",
   highlights: [
-    ["A living room worth sitting in", "Theater seating faces the entertainment center and fireplace, with an XL sofa sleeper that extends to king size when company stays over."],
-    ["Two kitchens, zero excuses", "A full middle kitchen inside — 21\" Furrion range, 12V solar-friendly fridge, microwave, free-standing dinette — plus an outdoor kitchen for campground nights."],
-    ["Setup that doesn't eat your Friday", "Electric four-point auto leveling, two electric awnings (11' and 14'), on-demand tankless water heater, and 50 amp service."],
-    ["Room where it counts", "A 48\" x 30\" shower with a glass door and skylight, full pass-through storage, and it sleeps 4 without feeling tight."]
+    ["A second room, not a curtain", "The middle bonus room has a tri-fold sleeper sofa, a dresser, and wardrobes, with the loft above it for kids or extra guests. That's the difference between hosting people and stacking them."],
+    ["The back end feels like a house", "Opposing slides open the rear living area around theater seating, another tri-fold sofa, and the entertainment center. There's a hidden pantry behind it, which is exactly the kind of storage you don't appreciate until the first grocery run."],
+    ["A kitchen you can cook in", "A real island, solid surface countertops, a 16 cu ft 12V refrigerator, and a three-burner cooktop. The tankless water heater means nobody's timing their shower around everybody else's."],
+    ["Setup and storage sorted", "Electric four-point auto leveling, two electric awnings at 10' and 16', unobstructed pass-through storage, 75 gallons of fresh water, 50 amp service, and washer/dryer available."]
   ],
   gallery: [
-    ["images/living.jpg", "Rear living room with sofa and dinette"],
-    ["images/kitchen.jpg", "Middle kitchen with white cabinetry"],
-    ["images/bedroom.jpg", "Front bedroom"]
+    ["images/living.jpg", "Rear living area and kitchen island, with the loft showing above the bonus room"],
+    ["images/bonus-room.jpg", "Middle bonus room with tri-fold sleeper sofa"],
+    ["images/loft.jpg", "Loft above the bonus room"],
+    ["images/fireplace.jpg", "Entertainment center and fireplace"],
+    ["images/pantry.jpg", "Hidden pantry shelves"],
+    ["images/bedroom.jpg", "Front private queen bedroom"]
   ],
-  marketplaceUrl: "https://www.facebook.com/marketplace/item/1056094767537411/"
+  notice: "One heads-up on timing: Gavins Point is closed Thursday December 24 through Sunday December 27 for Christmas, and we reopen Monday December 28. Send this over any time, and we'll set your walkthrough for a day the gate's actually open.",
+  marketplaceUrl: "https://www.facebook.com/marketplace/item/1731210698520940"
 };

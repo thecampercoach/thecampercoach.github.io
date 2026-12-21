@@ -48,6 +48,7 @@ document.getElementById("app").innerHTML=`
 <div class="grid gallery">${c.gallery.map(g=>`<img src="${g[0]}" alt="${g[1]}" loading="lazy"/>`).join("")}</div>
 <section class="contact" id="contact"><h2>Want a walkthrough, or just more info?</h2>
 <p class="lede">Tell me where to reach you and I'll get back to you myself. We can set up a time to walk through it together, talk trade or financing, or I can just answer questions first. No pressure either way.</p>
+${c.notice?`<p class="lede" style="font-weight:700">${c.notice}</p>`:""}
 ${c.formEndpoint?`
 <form id="lead-form" action="${c.formEndpoint}" method="POST">
 <input type="hidden" name="camper" value="${c.title} — Stock #${c.stock} — ${money(c.salePrice)} — week of ${c.weekOf}"/>
