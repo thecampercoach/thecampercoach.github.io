@@ -7,34 +7,32 @@
 //    unless Breandan confirmed that unit is clearance.
 // FORM: set formEndpoint to the Formspree endpoint (https://formspree.io/f/XXXX)
 // once Breandan approves it. Empty = form shows a call-us fallback, never a dead submit.
+// ROTATION NOTE (Dec 28, 2026): Montana 3100RL #2493 replaces the Cougar 360MBI #2486.
+// The Cougar's Christmas closure notice and its walkthrough videoUrl/videoTitle are
+// intentionally gone: the closure ended Dec 27 and the video belongs to the Cougar.
 window.CAMPER_OF_THE_WEEK = {
   formEndpoint: "https://formspree.io/f/xnpvbjqr",
-  weekOf: "December 21, 2026",
+  weekOf: "December 28, 2026",
   condition: "New",
-  title: "2027 Keystone Cougar 360MBI",
+  title: "2027 Keystone Montana 3100RL",
   kind: "Fifth wheel",
-  stock: "2486",
-  listPrice: 104329,
-  salePrice: 75249,
+  stock: "2493",
+  listPrice: 159999,
+  salePrice: 125294,
   hero: "images/hero.jpg",
-  heroAlt: "2027 Keystone Cougar 360MBI fifth wheel from the entry side, door and steps showing",
-  intro: "Most fifth wheels make everybody share one living space and hope for the best. This one gives you a room in the middle with a door you can actually close, and a loft above it the kids will claim before you've finished the walkthrough. Four slides open the back end around theater seating and a kitchen island, and you still get your own private bedroom up front. It sleeps 7, runs 39 ft 3 in, and it's the floorplan I'd point a family with guests, grandkids, or a work-from-the-campground job toward first.",
+  heroAlt: "2027 Keystone Montana 3100RL fifth wheel from the entry side, door and steps showing",
+  intro: "The rear living Montana for couples who want real luxury without towing a 43 footer. Dual opposing slides open the kitchen and living area wide, with power theater seating and a rear sofa facing the entertainment center and fireplace. Up front you get a king bed slide, a front wardrobe, and a second wardrobe with washer and dryer prep, so longer stays feel like home instead of a workaround. It sleeps 4, runs 35 ft 11 in, and it is built for four-season living.",
   highlights: [
-    ["A second room, not a curtain", "The middle bonus room has a tri-fold sleeper sofa, a dresser, and wardrobes, with the loft above it for kids or extra guests. That's the difference between hosting people and stacking them."],
-    ["The back end feels like a house", "Opposing slides open the rear living area around theater seating, another tri-fold sofa, and the entertainment center. There's a hidden pantry behind it, which is exactly the kind of storage you don't appreciate until the first grocery run."],
-    ["A kitchen you can cook in", "A real island, solid surface countertops, a 16 cu ft 12V refrigerator, and a three-burner cooktop. The tankless water heater means nobody's timing their shower around everybody else's."],
-    ["Setup and storage sorted", "Electric four-point auto leveling, two electric awnings at 10' and 16', unobstructed pass-through storage, 75 gallons of fresh water, 50 amp service, and washer/dryer available."]
+    ["A living room worth the drive", "Power theater seating and a rear sofa face the entertainment center with fireplace and a 55 inch 4K Smart TV, with a ceiling fan overhead in the rear living area."],
+    ["A kitchen that cooks like home", "A real island with solid surface countertops, a 20 cu ft 12V refrigerator, a four-burner range with convection cooking, and a swing-out hidden pantry behind the entertainment center."],
+    ["A front bedroom that feels like one", "King bed slide with dual nightstands, a front wardrobe, a second wardrobe with washer and dryer prep, and a 40 inch 4K Smart TV. The bath runs a 30 by 48 shower with real counter space."],
+    ["Built for long stays", "Four-season living package, two power awnings at 10 and 18 feet, an exterior pull-out storage tray, 77 gallons of fresh water, 50 amp service, and an on-demand water heater."]
   ],
   gallery: [
-    ["images/living.jpg", "Rear living area and kitchen island, with the loft showing above the bonus room"],
-    ["images/bonus-room.jpg", "Middle bonus room with tri-fold sleeper sofa"],
-    ["images/loft.jpg", "Loft above the bonus room"],
-    ["images/fireplace.jpg", "Entertainment center and fireplace"],
-    ["images/pantry.jpg", "Hidden pantry shelves"],
-    ["images/bedroom.jpg", "Front private queen bedroom"]
+    ["images/living.jpg", "Rear sofa in the rear living area"],
+    ["images/kitchen.jpg", "Kitchen island with solid surface countertops"],
+    ["images/bedroom.jpg", "Front bedroom with king bed, dresser and TV"],
+    ["images/bathroom.jpg", "Bathroom vanity and 30 by 48 shower"]
   ],
-  notice: "One heads-up on timing: Gavins Point is closed Thursday December 24 through Sunday December 27 for Christmas, and we reopen Monday December 28. Send this over any time, and we'll set your walkthrough for a day the gate's actually open.",
-  videoUrl: "https://www.youtube.com/embed/8wYfYAe3U7c",
-  videoTitle: "2027 Keystone Cougar 360MBI Walkthrough",
-  marketplaceUrl: "https://www.facebook.com/marketplace/item/1731210698520940"
+  marketplaceUrl: "https://www.facebook.com/marketplace/item/2104882573801042/"
 };
